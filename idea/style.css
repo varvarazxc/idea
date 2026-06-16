@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #f4f7fc;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+#app {
+  max-width: 800px;
+  width: 100%;
+  background: white;
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #1e293b;
+}
+
+#auth-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+#user-greeting {
+  font-weight: 500;
+  color: #0f172a;
+}
+
+button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 40px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+button.secondary {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+button.secondary:hover {
+  background: #cbd5e1;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  transition: border 0.2s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+#auth-section {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+#auth-section h2 {
+  margin-bottom: 1rem;
+  color: #0f172a;
+}
+
+#auth-section p {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+}
+
+#auth-section a {
+  color: #3b82f6;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+#main-content {
+  margin-top: 1.5rem;
+}
+
+#idea-form {
+  background: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+}
+
+#filter-section {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+#filter-section input {
+  flex: 2;
+  min-width: 180px;
+  margin-bottom: 0;
+}
+
+#filter-section button {
+  flex: 0 0 auto;
+}
+
+.idea-card {
+  background: #f8fafc;
+  padding: 1.2rem 1.5rem;
+  border-radius: 16px;
+  margin-bottom: 1rem;
+  border-left: 5px solid #3b82f6;
+}
+
+.idea-card h3 {
+  font-size: 1.2rem;
+  color: #0f172a;
+  margin-bottom: 0.3rem;
+}
+
+.idea-card p {
+  color: #334155;
+  margin: 0.3rem 0;
+}
+
+.idea-card .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.idea-card .tag {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 0.2rem 0.8rem;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.idea-card .delete-btn {
+  background: #ef4444;
+  padding: 0.3rem 1rem;
+  font-size: 0.8rem;
+  margin-top: 0.6rem;
+  border-radius: 30px;
+}
+.idea-card .delete-btn:hover {
+  background: #dc2626;
+}
+
+#ideas-list .empty {
+  color: #64748b;
+  text-align: center;
+  padding: 2rem 0;
+}

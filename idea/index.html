@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дневник идей</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Шапка -->
+    <header>
+      <h1>💡 Дневник идей</h1>
+      <div id="auth-header">
+        <span id="user-greeting"></span>
+        <button id="logout-btn" style="display:none;">Выйти</button>
+      </div>
+    </header>
+
+    <!-- Форма регистрации/входа -->
+    <section id="auth-section">
+      <div id="login-form">
+        <h2>Вход</h2>
+        <input type="text" id="login-username" placeholder="Имя пользователя">
+        <input type="password" id="login-password" placeholder="Пароль">
+        <button id="login-btn">Войти</button>
+        <p>Нет аккаунта? <a href="#" id="show-register">Зарегистрироваться</a></p>
+      </div>
+
+      <div id="register-form" style="display:none;">
+        <h2>Регистрация</h2>
+        <input type="text" id="reg-username" placeholder="Имя пользователя">
+        <input type="password" id="reg-password" placeholder="Пароль">
+        <button id="register-btn">Зарегистрироваться</button>
+        <p>Уже есть аккаунт? <a href="#" id="show-login">Войти</a></p>
+      </div>
+    </section>
+
+    <!-- Основной контент (только для авторизованных) -->
+    <section id="main-content" style="display:none;">
+      <div id="idea-form">
+        <input type="text" id="idea-title" placeholder="Заголовок идеи">
+        <textarea id="idea-text" placeholder="Описание..."></textarea>
+        <input type="text" id="idea-tags" placeholder="Теги (через запятую)">
+        <button id="add-idea-btn">➕ Добавить идею</button>
+      </div>
+
+      <div id="filter-section">
+        <input type="text" id="filter-tags" placeholder="Фильтр по тегам (через запятую)">
+        <button id="filter-btn">🔍 Фильтровать</button>
+        <button id="reset-filter-btn">❌ Сбросить</button>
+      </div>
+
+      <div id="ideas-list"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
